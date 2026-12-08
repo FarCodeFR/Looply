@@ -1,8 +1,6 @@
-export default function AccountLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+import { ChildrenProps } from "@/lib/types";
+
+export default function AccountLayout({ children }: ChildrenProps) {
   return (
     <div>
       <nav>Mes achats · Mes annonces</nav>

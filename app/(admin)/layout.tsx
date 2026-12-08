@@ -1,8 +1,6 @@
-export default function AdminLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+import { ChildrenProps } from "@/lib/types";
+
+export default function AdminLayout({ children }: ChildrenProps) {
   return (
     <div>
       <aside>Modération</aside>
