@@ -1,0 +1,88 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  transition:
+    transform 0.15s,
+    box-shadow 0.15s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.image {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  background: #f1ede6;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #1f1f1f;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 14px;
+}
+
+.categorie {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #8a8a8a;
+}
+
+.titre {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f1f1f;
+}
+
+.prixLigne {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.prix {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1f1f1f;
+}
+
+.prixOrigine {
+  font-size: 14px;
+  color: #a0a0a0;
+}
+
+.lien {
+  text-decoration: none;
+  color: inherit;
+}
+
+.etat {
+  font-size: 13px;
+  color: #5c7a5c;
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
