@@ -1,0 +1,22 @@
+.entete {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 20px 12px 4px;
+}
+
+.titre {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  color: #171717;
+}
+
+@media (min-width: 960px) {
+  .entete {
+    padding: 32px 24px 8px;
+  }
+
+  .titre {
+    font-size: 28px;
+  }
+}

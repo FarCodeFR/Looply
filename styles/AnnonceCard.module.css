@@ -1,88 +1,75 @@
-.card {
-  display: flex;
-  flex-direction: column;
-  border: 1px solid #e5e5e5;
-  border-radius: 12px;
-  overflow: hidden;
-  background: #fff;
-  transition:
-    transform 0.15s,
-    box-shadow 0.15s;
-}
-
-.card:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
-}
-
-.image {
-  position: relative;
-  aspect-ratio: 4 / 3;
-  background: #f1ede6;
-}
-
-.badge {
-  position: absolute;
-  top: 10px;
-  left: 10px;
-  padding: 4px 10px;
-  border-radius: 999px;
-  background: #1f1f1f;
-  color: #fff;
-  font-size: 12px;
-  font-weight: 600;
-}
-
-.body {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  padding: 14px;
-}
-
-.categorie {
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: #8a8a8a;
-}
-
-.titre {
-  margin: 0;
-  font-size: 16px;
-  font-weight: 600;
-  color: #1f1f1f;
-}
-
-.prixLigne {
-  display: flex;
-  align-items: baseline;
-  gap: 8px;
-}
-
-.prix {
-  font-size: 18px;
-  font-weight: 700;
-  color: #1f1f1f;
-}
-
-.prixOrigine {
-  font-size: 14px;
-  color: #a0a0a0;
-}
-
 .lien {
   text-decoration: none;
   color: inherit;
 }
 
-.etat {
-  font-size: 13px;
-  color: #5c7a5c;
+.card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
 }
 
-.grille {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 20px;
+.image {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  border-radius: 4px;
+  background: #f2f2f2;
+  overflow: hidden;
+}
+
+.badge {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #171717;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 2px 0;
+}
+
+.prixLigne {
+  order: -1;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.prix {
+  font-size: 15px;
+  font-weight: 700;
+  color: #171717;
+}
+
+.prixOrigine {
+  font-size: 13px;
+  color: #999;
+}
+
+.titre {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 400;
+  color: #4d4d4d;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.categorie,
+.etat {
+  font-size: 12px;
+  color: #999;
+}
+
+.card:hover .image {
+  opacity: 0.92;
 }
