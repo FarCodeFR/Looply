@@ -29,3 +29,7 @@ export type Commande = {
   statut: StatutCommande;
   dateCreation: string;
 };
+
+export type ChildrenProps = {
+  children: React.ReactNode;
+};
