@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { BookButton } from "@/components/book-button";
 import { formatListed, formatPrice, getProduct } from "@/lib/mock-products";
 
 // Fiche d'un produit, à l'adresse "/products/42" par exemple.
@@ -25,6 +26,8 @@ const ProductPage = async ({ params }: PageProps<"/products/[id]">) => {
         ligne depuis le {formatListed(product.startsAt)}
       </p>
       <p className="text-lg leading-8">{product.description}</p>
+      {/* Le reste de la page est rendu sur le serveur, seul ce bouton est interactif. */}
+      <BookButton />
     </article>
   );
 };
