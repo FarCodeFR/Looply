@@ -8,7 +8,7 @@ const ProductNotFound = () => {
         Pièce introuvable
       </h1>
       <p className="text-black/70">
-        Cette pièce n&apos;est pas dans la sélection.
+        {"Cette pièce n'est pas dans la sélection."}
       </p>
       <Link
         href="/products"

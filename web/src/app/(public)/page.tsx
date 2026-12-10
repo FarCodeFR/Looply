@@ -12,9 +12,7 @@ const HomePage = () => {
         Chaque objet a une seconde histoire.
       </h1>
       <p className="text-lg leading-8 text-black/70">
-        Looply réunit des particuliers autour de vêtements et d&apos;objets
-        déco de seconde main. Tu parcours la sélection et tu réserves une
-        pièce.
+        {"Looply réunit des particuliers autour de vêtements et d'objets déco de seconde main. Tu parcours la sélection et tu réserves une pièce."}
       </p>
       <div className="flex flex-wrap gap-2">
         <span className="rounded-full bg-looply-orange px-4 py-2 text-xs font-semibold tracking-wide text-black uppercase">
